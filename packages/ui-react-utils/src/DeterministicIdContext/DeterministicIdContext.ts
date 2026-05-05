@@ -25,7 +25,6 @@ import React from 'react'
 import type { DeterministicIdProviderValue } from './DeterministicIdContextProvider'
 
 declare global {
-  // eslint-disable-next-line no-var
   var __INSTUI_GLOBAL_INSTANCE_COUNTER__: Map<string, number>
 }
 const instUIInstanceCounter = '__INSTUI_GLOBAL_INSTANCE_COUNTER__'

@@ -122,6 +122,7 @@ describe('<Calendar />', () => {
 
       expect(selectedDay).toBeDefined()
       if (selectedDay) {
+        // eslint-disable-next-line vitest/no-conditional-expect
         expect(window.getComputedStyle(selectedDay)?.background).toBe(
           'rgb(3, 137, 61)'
         )
